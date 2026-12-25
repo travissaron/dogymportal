@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DoGymPortal — Sovereign Martial Arts Club Portals (MIT Open Source &amp; Managed)</title>
+  <meta name="description" content="DoGymPortal is a zero-dependency martial arts club portal ecosystem. Free forever under the MIT License, with optional negotiable managed hosting, Dolibarr billing, and custom discipline packs.">
+  <meta name="theme-color" content="#1B2A4A">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="DoGymPortal Home">
+        <span class="hanko-mark" aria-hidden="true">道</span>
+        <span class="brand-text">
+          <strong>DoGymPortal</strong>
+          <small>Sovereign Martial Arts Portals</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#portals">Portals</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#mit-license">MIT Free</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#mit-license" class="btn btn-ghost">MIT Free ($0)</a>
+        <button type="button" class="btn btn-primary" data-open-quote="General Inquiry">Discuss Setup</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="pill-row">
+            <span class="pill pill-mit">MIT Licensed · $0 Forever</span>
+            <span class="pill pill-navy">Zero-Dependency PHP + SQLite</span>
+          </div>
+          <h1>Digital grading, attendance &amp; club portals built for real dojos and gyms.</h1>
+          <p class="lead">
+            <strong>DoGymPortal</strong> gives martial arts schools a fast, self-contained grading syllabus, kiosk attendance, fight logs, and certificate system. Use the <strong>100% free, unrestricted MIT edition</strong> on your own webhost—or let us handle hosting, Dolibarr billing, and customisation at <strong>flexible, club-friendly rates</strong>.
+          </p>
+          <div class="hero-ctas">
+            <a href="#mit-license" class="btn btn-mit btn-lg">
+              Get MIT Edition — Free &amp; Unrestricted
+            </a>
+            <a href="#pricing" class="btn btn-outline btn-lg">
+              View Negotiable Plans
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <strong>$0</strong>
+              <span>MIT License, no per-member tax</span>
+            </div>
+            <div class="stat">
+              <strong>1.6 MB</strong>
+              <span>Self-contained release archive</span>
+            </div>
+            <div class="stat">
+              <strong>0</strong>
+              <span>Composer, Node, or DB servers</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Portal Ecosystem Snapshot">
+          <div class="hero-card-header">
+            <div>
+              <span class="eyebrow">Ecosystem Overview</span>
+              <h2>6 Sovereign Discipline Portals</h2>
+            </div>
+            <span class="badge badge-live">Judo vWL1.1 Live</span>
+          </div>
+          <ul class="portal-mini-list">
+            <li class="is-live">
+              <span class="kanji">講道館柔道</span>
+              <div>
+                <strong>Kodokan Judo</strong>
+                <small>Gokyo, Katame, Kata, Kiosk, QR Certificates</small>
+              </div>
+              <span class="status-tag live">Live Now</span>
+            </li>
+            <li>
+              <span class="kanji">極真会</span>
+              <div>
+                <strong>Kyokushin Karate</strong>
+                <small>Kihon, Ido-geiko, Kata, Kumite logs</small>
+              </div>
+              <span class="status-tag roadmap">Roadmap</span>
+            </li>
+            <li>
+              <span class="kanji">柔術 · BJJ</span>
+              <div>
+                <strong>Brazilian Jiu-Jitsu</strong>
+                <small>Positions, Belt &amp; Stripe Progression</small>
+              </div>
+              <span class="status-tag roadmap">Roadmap</span>
+            </li>
+            <li>
+              <span class="kanji">태권도</span>
+              <div>
+                <strong>Taekwondo</strong>
+                <small>Poomsae, Kyorugi &amp; Kyu/Dan Syllabus</small>
+              </div>
+              <span class="status-tag roadmap">Roadmap</span>
+            </li>
+            <li>
+              <span class="kanji">MMA</span>
+              <div>
+                <strong>Mixed Martial Arts</strong>
+                <small>Striking, Wrestling, Cage &amp; Camp Logs</small>
+              </div>
+              <span class="status-tag roadmap">Roadmap</span>
+            </li>
+            <li>
+              <span class="kanji">日本柔術</span>
+              <div>
+                <strong>Japanese Jujutsu</strong>
+                <small>Gendai Core + Koryū Archival Index</small>
+              </div>
+              <span class="status-tag roadmap">Roadmap</span>
+            </li>
+            <li class="is-live">
+              <span class="kanji">道 · Any Art</span>
+              <div>
+                <strong>Generic Club Starter</strong>
+                <small>Placeholder syllabus for Kung Fu, Muay Thai &amp; more</small>
+              </div>
+              <span class="status-tag live">MIT Ready</span>
+            </li>
+          </ul>
+          <div class="hero-card-footer">
+            <span>Each portal stands alone. Optional cross-links connect shared roots.</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Prominent MIT Free & Unrestricted Banner -->
+    <section id="mit-license" class="mit-spotlight">
+      <div class="container">
+        <div class="mit-box">
+          <div class="mit-badge-col">
+            <div class="mit-seal">
+              <span class="mit-price">$0</span>
+              <span class="mit-term">MIT LICENSE</span>
+              <span class="mit-sub">Free Forever</span>
+            </div>
+          </div>
+          <div class="mit-content">
+            <span class="eyebrow">No Lock-In · No Per-Student Fees · No Restrictions</span>
+            <h2>Free from restriction. Free from price.</h2>
+            <p>
+              We believe community dojos and independent instructors should always own their club data and software. The core <strong>DoGymPortal Whitelabel</strong> codebase is released under the permissive <strong>MIT License</strong>—meaning you can download it, host it anywhere, rebrand it, modify every file, and run it for 10 students or 10,000 without paying a cent.
+            </p>
+            <div class="mit-grid">
+              <div class="mit-point">
+                <strong>Use Without Restriction</strong>
+                <span>Commercial gyms, non-profit clubs, or national associations—no seat limits, no feature paywalls, no telemetry.</span>
+              </div>
+              <div class="mit-point">
+                <strong>Runs on Any PHP 8.1+ Host</strong>
+                <span>Upload to cPanel, LiteSpeed, Apache, Nginx, or Caddy. SQLite auto-migrates on first visit—no database server needed.</span>
+              </div>
+              <div class="mit-point">
+                <strong>Full Whitelabel Control</strong>
+                <span>Set your club name, kanji mark, accent colour, Hanko seals, and landing page copy right inside the Admin UI.</span>
+              </div>
+            </div>
+            <div class="mit-actions">
+              <button type="button" class="btn btn-mit" data-open-quote="MIT Self-Hosted Download / Repo Access">
+                Get MIT Release &amp; Setup Guide
+              </button>
+              <a href="#pricing" class="btn btn-ghost-light">Compare with Managed Hosting →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Portals Showcase -->
+    <section id="portals" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">The Portal Suite</span>
+          <h2>Sovereign portals for every discipline</h2>
+          <p>
+            Each discipline is designed as a self-contained portal with its own authentic terminology, rank structure, and curriculum—never forced into another art's mould. Select a discipline below to inspect its structure.
+          </p>
+        </div>
+
+        <div class="discipline-tabs" role="tablist" aria-label="Select Martial Art Portal">
+          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-discipline="judo">
+            <span class="tab-kanji">講道館柔道</span>
+            <span>Kodokan Judo</span>
+            <em class="tab-tag live">Live</em>
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-discipline="kyokushin">
+            <span class="tab-kanji">極真会</span>
+            <span>Kyokushin</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-discipline="bjj">
+            <span class="tab-kanji">柔術 · BJJ</span>
+            <span>BJJ</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-discipline="tkd">
+            <span class="tab-kanji">태권도</span>
+            <span>Taekwondo</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-discipline="mma">
+            <span class="tab-kanji">MMA</span>
+            <span>MMA</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-discipline="jujutsu">
+            <span class="tab-kanji">日本柔術</span>
+            <span>Japanese Jujutsu</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-discipline="generic">
+            <span class="tab-kanji">道 · Any Art</span>
+            <span>Generic Starter</span>
+            <em class="tab-tag live">MIT</em>
+          </button>
+        </div>
+
+        <div class="discipline-panel" id="discipline-panel" role="tabpanel">
+          <!-- Populated / updated by app.js, with Judo default rendered for no-JS -->
+          <div class="panel-main">
+            <div class="panel-top">
+              <div>
+                <span class="badge badge-live" id="dp-status">Available Now · vWL1.1</span>
+                <h3 id="dp-title">Kodokan Judo Portal <span class="jp-inline" id="dp-kanji">講道館柔道</span></h3>
+              </div>
+            </div>
+            <p id="dp-desc">
+              A complete, production-ready digital grading syllabus and club management portal. Built for Senior Kyu and Dan progression with instant AJAX technique sign-offs, Gokyo-no-waza video markers, Katame-waza, Nage-no-Kata, tablet kiosk attendance, fight logs, and QR-verified certificates stamped with your club's Hanko seal.
+            </p>
+            <ul class="panel-features" id="dp-features">
+              <li>Interactive Kyu &amp; Dan grading checklists with Sensei verification</li>
+              <li>Gokyo 40 throws, Katame-waza library &amp; Nage-no-Kata 5-set breakdown</li>
+              <li>Tablet Kiosk mode with bcrypt-hashed Sensei PIN unlock</li>
+              <li>Printable grading assessment slips with QR verification &amp; Hanko seal</li>
+              <li>Optional Dolibarr + Stripe recurring membership &amp; club store integration</li>
+            </ul>
+          </div>
+          <div class="panel-side">
+            <div class="edge-card">
+              <span class="eyebrow">Optional Cross-Portal Edges</span>
+              <h4>Historical &amp; Technical Links</h4>
+              <p class="small muted">
+                While this portal operates 100% independently, verified lineage and crossover edges can be surfaced as subtle contextual badges:
+              </p>
+              <div class="edge-list" id="dp-edges">
+                <div class="edge-item">
+                  <strong>天神真楊流 (Tenjin Shin'yō-ryū)</strong>
+                  <span>Direct ancestor of Kime-no-kata, Itsutsu-no-kata &amp; Atemi-waza</span>
+                </div>
+                <div class="edge-item">
+                  <strong>起倒流 (Kitō-ryū)</strong>
+                  <span>Primary source of Kuzushi, throwing mechanics &amp; Koshiki-no-kata</span>
+                </div>
+                <div class="edge-item">
+                  <strong>Brazilian Jiu-Jitsu (BJJ)</strong>
+                  <span>Shared Kōsen Judo &amp; Ne-waza groundwork crossover</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Architecture Section -->
+    <section id="architecture" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Architecture &amp; Respectful Lineage</span>
+          <h2>Stand-alone by design. Connected where it matters.</h2>
+          <p>
+            Multi-discipline academies shouldn't have to force Karate, BJJ, or Jujutsu into a Judo template. DoGymPortal separates core curricula from cross-portal relationships.
+          </p>
+        </div>
+
+        <div class="arch-grid">
+          <article class="arch-card">
+            <div class="arch-num">01</div>
+            <h3>Sovereign Core Schemas</h3>
+            <p>
+              Every portal owns its native taxonomy—<em>Kihon / Kata / Kumite</em> for Kyokushin, position hierarchies for BJJ, <em>Poomsae / Kyorugi</em> for Taekwondo, and <em>Gokyo / Katame</em> for Judo. Nothing requires another portal to run.
+            </p>
+          </article>
+          <article class="arch-card">
+            <div class="arch-num">02</div>
+            <h3>Decoupled Edge Graph</h3>
+            <p>
+              Historical lineages and technical crossovers live in an optional <code>cross_portal_edges.json</code> layer. Portals render cleanly on their own and surface a subtle <em>"Related Lineage / Crossover"</em> pill only when verified edges exist.
+            </p>
+          </article>
+          <article class="arch-card">
+            <div class="arch-num">03</div>
+            <h3>Respectful Koryū Boundaries</h3>
+            <p>
+              For classical Japanese Jujutsu (古流柔術), DoGymPortal pairs a modern Gendai syllabus with an <strong>archival historical index</strong>—documenting public <em>mokuroku</em> structures and founders without publishing proprietary <em>densho</em> instructions.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing & Negotiable Offerings -->
+    <section id="pricing" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Transparent &amp; Flexible Pricing</span>
+          <h2>Start free with MIT, or let us manage it for you</h2>
+          <p>
+            All commercial tiers below (in <strong>AUD</strong>) are <strong>guide prices and openly negotiable</strong>. Community-run dojos, non-profit clubs, regional associations, and multi-discipline academies are warmly encouraged to reach out for tailored terms.
+          </p>
+        </div>
+
+        <div class="negotiable-banner">
+          <span class="neg-dot" aria-hidden="true"></span>
+          <div>
+            <strong>Pricing is negotiable — no club priced out.</strong>
+            <span>Non-profit dojo, volunteer Sensei, or migrating multiple disciplines? Tell us your budget and we'll work out a fair setup, or help you self-host the $0 MIT version.</span>
+          </div>
+          <button type="button" class="btn btn-outline btn-sm" data-open-quote="Custom / Community Club Rate">
+            Propose a Rate
+          </button>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- MIT Free -->
+          <article class="price-card is-mit">
+            <div class="price-top">
+              <span class="tier-pill mit">Free &amp; Unrestricted</span>
+              <h3>MIT Self-Hosted</h3>
+              <div class="price-figure">
+                <strong>$0</strong>
+                <span>forever · MIT License</span>
+              </div>
+              <p class="price-note">Own the code, host it yourself, zero restrictions.</p>
+            </div>
+            <ul class="price-list">
+              <li>Full whitelabel PHP 8.1+ &amp; SQLite source</li>
+              <li>Unlimited students, instructors &amp; gradings</li>
+              <li>Kiosk attendance, fight logs &amp; QR certificates</li>
+              <li>In-app club branding, seals &amp; ZIP updates</li>
+              <li>Modify, fork, or self-host on any webhost</li>
+            </ul>
+            <button type="button" class="btn btn-mit btn-block" data-open-quote="MIT Self-Hosted ($0)">
+              Get MIT Edition ($0)
+            </button>
+          </article>
+
+          <!-- Tier A -->
+          <article class="price-card">
+            <div class="price-top">
+              <span class="tier-pill">Tier A · Negotiable</span>
+              <h3>Managed Club Portal</h3>
+              <div class="price-figure">
+                <strong>$25 – $49</strong>
+                <span>/ month (or $250 – $490 / yr)</span>
+              </div>
+              <p class="price-note">One-off setup: <strong>$150 – $350</strong> (negotiable)</p>
+            </div>
+            <ul class="price-list">
+              <li>Custom domain, SSL &amp; initial club branding</li>
+              <li>2–5 GB storage (YouTube video links included)</li>
+              <li>Optional local MP4 storage (+$10/mo per 10 GB)</li>
+              <li>Automated daily SQLite backups</li>
+              <li>Security patches, version updates &amp; email support</li>
+            </ul>
+            <button type="button" class="btn btn-primary btn-block" data-open-quote="Tier A — Managed Club Portal ($25–$49/mo)">
+              Discuss Tier A
+            </button>
+          </article>
+
+          <!-- Tier B -->
+          <article class="price-card is-featured">
+            <div class="price-top">
+              <span class="tier-pill accent">Tier B · Negotiable</span>
+              <h3>Portal + Isolated Dolibarr</h3>
+              <div class="price-figure">
+                <strong>$79 – $149</strong>
+                <span>/ month (Prod + Test)</span>
+              </div>
+              <p class="price-note">One-off setup: <strong>$450 – $900</strong> (negotiable)</p>
+            </div>
+            <ul class="price-list">
+              <li>Everything in Tier A Managed Portal</li>
+              <li>Isolated <strong>Prod + Test</strong> Dolibarr ERP instances</li>
+              <li>MariaDB + <code>dolirecurring</code> &amp; Stripe billing</li>
+              <li>10 GB storage + automated DB &amp; doc backups</li>
+              <li>Dolibarr &amp; plugin updates + priority support</li>
+            </ul>
+            <button type="button" class="btn btn-primary btn-block" data-open-quote="Tier B — Portal + Isolated Dolibarr ($79–$149/mo)">
+              Discuss Tier B
+            </button>
+          </article>
+
+          <!-- Tier C -->
+          <article class="price-card">
+            <div class="price-top">
+              <span class="tier-pill">Tier C · Negotiable</span>
+              <h3>Custom Dev &amp; Packs</h3>
+              <div class="price-figure">
+                <strong>$120 – $180</strong>
+                <span>/ hour (or $900 – $1,300 / day)</span>
+              </div>
+              <p class="price-note">Fixed-scope packs &amp; retainers available</p>
+            </div>
+            <ul class="price-list">
+              <li>Custom Branding &amp; Hanko/Seal Design: <strong>$250 – $500</strong></li>
+              <li>Custom Syllabus / Discipline Pack or CSV Migration: <strong>$300 – $750</strong></li>
+              <li>Monthly Retainer (5 hrs/mo): <strong>$500 – $750 / mo</strong></li>
+              <li>Custom federation exports &amp; API bridges</li>
+              <li>Flexible milestone pricing for club budgets</li>
+            </ul>
+            <button type="button" class="btn btn-outline btn-block" data-open-quote="Tier C — Custom Development / Add-On Pack">
+              Request Custom Scope
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section section-alt">
+      <div class="container faq-wrap">
+        <div class="section-head">
+          <span class="eyebrow">Questions &amp; Answers</span>
+          <h2>Common questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <details open>
+            <summary>Is the MIT version really free without any hidden limits?</summary>
+            <p>
+              Yes. The whitelabel portal is licensed under the standard MIT License. There are no student caps, no locked features, no "open-core" traps, and no requirement to pay anything. You can host it on your own server or shared cPanel hosting forever.
+            </p>
+          </details>
+          <details>
+            <summary>How does "negotiable pricing" work for managed hosting and setup?</summary>
+            <p>
+              The ranges listed (e.g., $25–$49/mo for Tier A, $79–$149/mo for Tier B) reflect typical hosting, backup, and support effort in AUD. If you run a volunteer community dojo, a small non-profit club, or want to bundle multiple discipline portals, tell us what works for your club and we will adjust the scope or rate.
+            </p>
+          </details>
+          <details>
+            <summary>Which portals are ready today vs. in development?</summary>
+            <p>
+              The <strong>Kodokan Judo</strong> portal (including the whitelabel release <code>vWL1.1</code>) is live and production-ready today. <strong>Kyokushin Karate</strong>, <strong>BJJ</strong>, <strong>Taekwondo</strong>, <strong>MMA</strong>, and <strong>Japanese Jujutsu</strong> (Gendai + Koryū archival index) are on the DoGymPortal roadmap and can also be accelerated via custom discipline packs.
+            </p>
+          </details>
+          <details>
+            <summary>What server requirements do I need if I self-host the MIT version?</summary>
+            <p>
+              Just <strong>PHP 8.1+</strong> with standard extensions (<code>pdo_sqlite</code>, <code>fileinfo</code>, <code>mbstring</code>, <code>json</code>, <code>session</code>) and ~20 MB of disk space. No Composer, no Node.js, and no MySQL/PostgreSQL setup required.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="hanko-mark sm" aria-hidden="true">道</span>
+        <div>
+          <strong>DoGymPortal</strong>
+          <small>Sovereign Martial Arts Club Portals · MIT Licensed Core</small>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#portals">Portals</a>
+        <a href="#mit-license">MIT License ($0)</a>
+        <a href="#pricing">Negotiable Pricing</a>
+        <button type="button" class="link-btn" data-open-quote="General Inquiry">Contact</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Quote / Inquiry Modal -->
+  <div class="modal-backdrop" id="quote-modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close dialog">&times;</button>
+      <span class="eyebrow">No-Obligation Conversation</span>
+      <h3 id="modal-title">Discuss Your Club Portal</h3>
+      <p class="small muted">
+        Whether you want the <strong>$0 MIT self-hosted edition</strong> or a <strong>negotiated managed setup</strong>, build a quick summary below to copy or email.
+      </p>
+
+      <form id="quote-form" class="quote-form">
+        <label>
+          <span>Selected Offering</span>
+          <input type="text" id="qf-tier" value="MIT Self-Hosted ($0)" required>
+        </label>
+
+        <div class="form-row">
+          <label>
+            <span>Primary Discipline</span>
+            <select id="qf-discipline">
+              <option value="Kodokan Judo (Live Now)">Kodokan Judo (Live Now)</option>
+              <option value="Kyokushin Karate">Kyokushin Karate</option>
+              <option value="Brazilian Jiu-Jitsu (BJJ)">Brazilian Jiu-Jitsu (BJJ)</option>
+              <option value="Taekwondo (TKD)">Taekwondo (TKD)</option>
+              <option value="Mixed Martial Arts (MMA)">Mixed Martial Arts (MMA)</option>
+              <option value="Japanese Jujutsu (Gendai + Koryū)">Japanese Jujutsu (Gendai + Koryū)</option>
+              <option value="Multi-Discipline Academy">Multi-Discipline Academy</option>
+            </select>
+          </label>
+          <label>
+            <span>Club Type</span>
+            <select id="qf-club-type">
+              <option value="Community / Non-Profit Dojo">Community / Non-Profit Dojo</option>
+              <option value="Commercial Gym / Academy">Commercial Gym / Academy</option>
+              <option value="University / School Club">University / School Club</option>
+              <option value="State / National Association">State / National Association</option>
+            </select>
+          </label>
+        </div>
+
+        <label>
+          <span>Club Name &amp; Notes / Budget Preference</span>
+          <textarea id="qf-notes" rows="3" placeholder="e.g., 80 active members, interested in Tier A or self-hosting MIT, would love to discuss community club pricing..."></textarea>
+        </label>
+
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-primary">Generate Inquiry Summary</button>
+          <button type="button" class="btn btn-outline" id="qf-copy" hidden>Copy to Clipboard</button>
+        </div>
+
+        <pre class="quote-preview" id="qf-output" hidden></pre>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
