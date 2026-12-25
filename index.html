@@ -12,6 +12,32 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div class="page-bg-silhouette" aria-hidden="true">
+    <svg viewBox="0 0 460 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Sleek Phalcon-inspired faceted Belgian Malinois (Bud) profile -->
+      <!-- Upright Malinois ears -->
+      <polygon points="244,24 228,82 260,72" fill="currentColor" opacity="0.92"/>
+      <polygon points="274,30 260,72 288,80" fill="currentColor" opacity="0.72"/>
+      <!-- Clean skull & forehead -->
+      <polygon points="228,82 260,72 298,94 252,110" fill="currentColor" opacity="0.88"/>
+      <polygon points="196,98 228,82 252,110 212,126" fill="currentColor" opacity="0.68"/>
+      <!-- Tapered, closed athletic muzzle, subtle canine fang & chin -->
+      <polygon points="298,94 366,112 362,124 288,120" fill="currentColor" opacity="0.94"/>
+      <polygon points="252,110 298,94 288,120 262,128" fill="currentColor" opacity="0.78"/>
+      <polygon points="332,122 342,123 335,134" fill="currentColor" opacity="0.96"/>
+      <polygon points="262,128 348,124 334,135 256,136" fill="currentColor" opacity="0.62"/>
+      <!-- Lean, athletic neck & throat line -->
+      <polygon points="196,98 252,110 256,136 178,168" fill="currentColor" opacity="0.82"/>
+      <polygon points="178,168 256,136 266,184 188,214" fill="currentColor" opacity="0.72"/>
+      <!-- Sweeping Phalcon-style shoulder & chest facets -->
+      <polygon points="142,148 196,98 178,168 118,196" fill="currentColor" opacity="0.54"/>
+      <polygon points="118,196 178,168 188,214 106,248" fill="currentColor" opacity="0.66"/>
+      <polygon points="188,214 266,184 274,244 176,276" fill="currentColor" opacity="0.84"/>
+      <polygon points="106,248 188,214 176,276 74,296" fill="currentColor" opacity="0.46"/>
+      <polygon points="176,276 274,244 252,318 156,332" fill="currentColor" opacity="0.58"/>
+      <polygon points="74,296 176,276 156,332 54,336" fill="currentColor" opacity="0.34"/>
+    </svg>
+  </div>
 
   <!-- Top Navigation -->
   <header class="site-header">
@@ -78,9 +104,12 @@
 
         <aside class="hero-card" aria-label="Portal Ecosystem Snapshot">
           <div class="hero-card-header">
-            <div>
-              <span class="eyebrow">Ecosystem Overview</span>
-              <h2>6 Sovereign Discipline Portals</h2>
+            <div class="hero-mascot-wrap">
+              <img src="assets/malinois-mascot.jpg" alt="DoGymPortal Belgian Malinois Mascot" class="hero-mascot" width="52" height="52">
+              <div>
+                <span class="eyebrow">Ecosystem Overview</span>
+                <h2>6 Sovereign Discipline Portals</h2>
+              </div>
             </div>
             <span class="badge badge-live">Judo vWL1.1 Live</span>
           </div>
@@ -180,10 +209,39 @@
                 <span>Set your club name, kanji mark, accent colour, Hanko seals, and landing page copy right inside the Admin UI.</span>
               </div>
             </div>
+            <div class="mit-repos">
+              <strong class="mit-repos-heading">Direct MIT GitHub Repositories (Clone or Download ZIP):</strong>
+              <div class="mit-repo-grid">
+                <a class="mit-repo-link" href="https://github.com/travissaron/judo-club-manager" target="_blank" rel="noopener">
+                  <span><strong>Kodokan Judo</strong> <em class="repo-tag live">Live vWL1.1</em></span>
+                  <code>github.com/travissaron/judo-club-manager</code>
+                </a>
+                <a class="mit-repo-link" href="https://github.com/travissaron/martial-arts-club-manager" target="_blank" rel="noopener">
+                  <span><strong>Generic Club Starter</strong> <em class="repo-tag live">MIT Ready</em></span>
+                  <code>github.com/travissaron/martial-arts-club-manager</code>
+                </a>
+                <a class="mit-repo-link" href="https://github.com/travissaron/kyokushin-club-manager" target="_blank" rel="noopener">
+                  <span><strong>Kyokushin Karate</strong> <em class="repo-tag wip">Active</em></span>
+                  <code>github.com/travissaron/kyokushin-club-manager</code>
+                </a>
+                <a class="mit-repo-link" href="https://github.com/travissaron/bjj-club-manager" target="_blank" rel="noopener">
+                  <span><strong>Brazilian Jiu-Jitsu (BJJ)</strong> <em class="repo-tag roadmap">Scaffold</em></span>
+                  <code>github.com/travissaron/bjj-club-manager</code>
+                </a>
+                <a class="mit-repo-link" href="https://github.com/travissaron/taekwondo-club-manager" target="_blank" rel="noopener">
+                  <span><strong>Taekwondo</strong> <em class="repo-tag roadmap">Scaffold</em></span>
+                  <code>github.com/travissaron/taekwondo-club-manager</code>
+                </a>
+                <a class="mit-repo-link" href="https://github.com/travissaron/mma-club-manager" target="_blank" rel="noopener">
+                  <span><strong>Mixed Martial Arts (MMA)</strong> <em class="repo-tag roadmap">Scaffold</em></span>
+                  <code>github.com/travissaron/mma-club-manager</code>
+                </a>
+              </div>
+            </div>
             <div class="mit-actions">
-              <button type="button" class="btn btn-mit" data-open-quote="MIT Self-Hosted Download / Repo Access">
-                Get MIT Release &amp; Setup Guide
-              </button>
+              <a href="https://github.com/travissaron/judo-club-manager" target="_blank" rel="noopener" class="btn btn-mit">
+                Browse Judo vWL1.1 on GitHub
+              </a>
               <a href="#pricing" class="btn btn-ghost-light">Compare with Managed Hosting →</a>
             </div>
           </div>

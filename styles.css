@@ -161,8 +161,29 @@ code {
 .nav-links a:hover { color: var(--accent); }
 .nav-actions { display: flex; align-items: center; gap: 8px; }
 
+/* Full-page background silhouette (Bud) */
+.page-bg-silhouette {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--accent);
+  opacity: 0.085;
+  pointer-events: none;
+  z-index: 0;
+}
+.page-bg-silhouette svg {
+  width: min(760px, 88vw);
+  height: auto;
+  display: block;
+}
+main, .site-footer { position: relative; z-index: 1; }
+
 /* Hero */
-.hero { padding: 54px 0 64px; }
+.hero {
+  position: relative;
+  padding: 54px 0 64px;
+}
 .hero-grid {
   display: grid;
   grid-template-columns: 1.18fr 0.92fr;
@@ -208,6 +229,19 @@ code {
   align-items: flex-start;
   gap: 12px;
   margin-bottom: 16px;
+}
+.hero-mascot-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.hero-mascot {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 1px solid var(--border);
+  flex-shrink: 0;
 }
 .hero-card-header h2 { font-size: 20px; margin: 0; color: var(--accent); }
 
@@ -308,11 +342,63 @@ code {
 }
 .mit-point strong { display: block; font-size: 14px; margin-bottom: 4px; color: #fff; }
 .mit-point span { font-size: 13px; color: rgba(255, 255, 255, 0.8); line-height: 1.45; display: block; }
+.mit-repos { margin: 0 0 24px; }
+.mit-repos-heading {
+  display: block;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 10px;
+}
+.mit-repo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+.mit-repo-link {
+  display: block;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  padding: 10px 12px;
+  text-decoration: none;
+  color: #fff;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.mit-repo-link:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+.mit-repo-link span {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+.mit-repo-link code {
+  display: block;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.72);
+  word-break: break-all;
+}
+.repo-tag {
+  font-style: normal;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 2px 6px;
+  border-radius: 999px;
+}
+.repo-tag.live { background: rgba(16, 185, 129, 0.22); color: #6ee7b7; }
+.repo-tag.wip { background: rgba(245, 158, 11, 0.22); color: #fcd34d; }
+.repo-tag.roadmap { background: rgba(255, 255, 255, 0.14); color: rgba(255, 255, 255, 0.8); }
 .mit-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
 /* Sections */
 .section { padding: 68px 0; }
-.section-alt { background: var(--bg-alt); border-block: 1px solid var(--border); }
+.section-alt { background: rgba(241, 245, 244, 0.82); border-block: 1px solid var(--border); }
 .section-head { max-width: 720px; margin-bottom: 32px; }
 .section-head h2 { font-size: clamp(26px, 3vw, 34px); color: var(--accent); }
 
@@ -587,7 +673,8 @@ code {
   .arch-grid {
     grid-template-columns: 1fr;
   }
-  .mit-grid { grid-template-columns: 1fr; }
+  .mit-grid,
+  .mit-repo-grid { grid-template-columns: 1fr; }
   .nav-links { display: none; }
 }
 @media (max-width: 600px) {
