@@ -184,11 +184,13 @@
   const qfForm = document.getElementById('quote-form');
   const qfOutput = document.getElementById('qf-output');
   const qfCopy = document.getElementById('qf-copy');
+  const qfMailto = document.getElementById('qf-mailto');
 
   function openModal(tierLabel) {
     qfTier.value = tierLabel || 'MIT Self-Hosted ($0)';
     qfOutput.hidden = true;
     qfCopy.hidden = true;
+    if (qfMailto) qfMailto.hidden = true;
     modal.hidden = false;
     qfTier.focus();
   }
@@ -224,6 +226,12 @@
     qfOutput.hidden = false;
     qfCopy.hidden = false;
     qfCopy.textContent = 'Copy to Clipboard';
+    if (qfMailto) {
+      const subject = encodeURIComponent(`DoGymPortal Inquiry — ${qfTier.value}`);
+      const body = encodeURIComponent(summary);
+      qfMailto.href = `mailto:admin@xten.au?subject=${subject}&body=${body}`;
+      qfMailto.hidden = false;
+    }
   });
 
   qfCopy.addEventListener('click', async () => {
